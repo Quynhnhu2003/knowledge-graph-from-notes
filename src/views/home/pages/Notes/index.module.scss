@@ -1,0 +1,55 @@
+.editorWrapper {
+  background: #fafafa;
+  border-right: 1px solid #e5e7eb;
+
+  padding: 16px;
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.editorTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: #6b7280; // gray-500
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+
+  margin-bottom: 8px;
+}
+
+.textarea {
+  flex: 1;
+
+  width: 100%;
+  min-height: 200px;
+
+  resize: none;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+
+  padding: 12px 14px;
+
+  background-color: #ffffff;
+  color: #111827;
+
+  font-size: 14px;
+  line-height: 1.6;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+
+  outline: none;
+
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+
+  &::placeholder {
+    color: #9ca3af;
+    white-space: pre-line;
+  }
+
+  &:focus {
+    border-color: #3b82f6; // blue-500
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+  }
+}
